@@ -2203,6 +2203,7 @@
 			(at 2 -2 0)
 			(unlocked yes)
 			(layer "B.Fab")
+			(hide yes)
 			(uuid "eded78e2-5311-4acc-9309-20358df3a5ff")
 			(effects
 				(font
@@ -2286,19 +2287,6 @@
 			(fill no)
 			(layer "B.Fab")
 			(uuid "71e89f9f-28f0-4f25-9093-e9a3496a24c0")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 4 -3.5 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(uuid "91a56b2f-3891-48b5-aaf2-31be3df6e10b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
 		)
 		(pad "1" smd rect
 			(at 0 0 180)

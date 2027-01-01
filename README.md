@@ -1,4 +1,4 @@
-# FritzHum - PCB environmental (humidy and temperature) sensor
+# FritzHum - PCB environmental (humidity and temperature) sensor
 
 ## Project description
 
@@ -10,6 +10,10 @@ An humidity and temperature sensor for environmental sensing and control. Techno
 - One analog input pin for the NTC.
 - One digital pin for the one-wire implementation.
 - Three pins for the HR202L sensor (two digital, one analog).
+
+The ideas' sketch:
+
+![sketching-the-idea.png](sketching-the-idea.png)
 
 ## Necessary materials and software
 
