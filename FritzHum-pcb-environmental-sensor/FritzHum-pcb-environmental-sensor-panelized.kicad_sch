@@ -5,6 +5,187 @@
 	(uuid "abb224ae-75f4-495b-84f1-5facb578571b")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Connector:Conn_01x02_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02_Pin"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_Pin_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -1815,7 +1996,7 @@
 			(uuid "bda7fa96-1dc0-437a-a41c-bf74321b514a")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
 					(reference "TP6")
 					(unit 1)
@@ -1894,7 +2075,7 @@
 			(uuid "bd0843cd-e6b9-4512-8df6-2e1a2125342f")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
 					(reference "TP4")
 					(unit 1)
@@ -1970,7 +2151,7 @@
 			(uuid "a9c539e3-421e-4fc3-bfed-cb1038dded42")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
 					(reference "TP3")
 					(unit 1)
@@ -2048,7 +2229,7 @@
 			(uuid "d94a3502-9e33-48d7-99a3-e5a75a34de1f")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
 					(reference "#PWR01")
 					(unit 1)
@@ -2124,7 +2305,7 @@
 			(uuid "0fc099c9-172d-4b2a-b25f-e1baae699d2a")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
 					(reference "TP5")
 					(unit 1)
@@ -2200,7 +2381,7 @@
 			(uuid "934134ad-2226-40f8-809b-1c8d86e48e74")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
 					(reference "TP2")
 					(unit 1)
@@ -2282,7 +2463,7 @@
 			(uuid "0a77abc3-0000-46fa-bea9-69d54a10b2f7")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
 					(reference "TH1")
 					(unit 1)
@@ -2360,9 +2541,85 @@
 			(uuid "8929f80e-38b5-4dc9-9975-3572313f5d2d")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
 					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 241.3 55.88 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "84e23b56-f0d3-4f0d-81fa-d414b5b06c15")
+		(property "Reference" "TP10"
+			(at 248.158 55.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 255.016 55.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 241.3 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 241.3 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "035a179f-f729-4753-b72e-66f0ab72cce2")
+		)
+		(instances
+			(project "FritzHum-pcb-environmental-sensor-panelized"
+				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
+					(reference "TP10")
 					(unit 1)
 				)
 			)
@@ -2436,7 +2693,7 @@
 			(uuid "a0256690-d76d-47d1-9f7d-884b8a015b7d")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
 					(reference "TP8")
 					(unit 1)
@@ -2516,9 +2773,85 @@
 			(uuid "b1d74938-a919-4054-a05a-518edbdcd7d1")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 241.3 53.34 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "91d5e9b3-a6f0-46b8-9c79-73e34c16d46a")
+		(property "Reference" "TP9"
+			(at 247.396 53.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 254 53.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 241.3 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 241.3 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "becda01c-e4aa-4364-8614-62beae9fd5ca")
+		)
+		(instances
+			(project "FritzHum-pcb-environmental-sensor-panelized"
+				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
+					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -2592,85 +2925,9 @@
 			(uuid "ef44b7ef-8414-4b75-a109-8f25e728c624")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
 					(reference "TP1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 233.68 35.56 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9bddab17-2af1-424c-bb42-5ca220183d73")
-		(property "Reference" "TP10"
-			(at 240.538 35.56 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 247.396 35.56 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 233.68 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 233.68 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 233.68 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f6a58fa7-7e0b-47dc-b7b9-317a2bf66e86")
-		)
-		(instances
-			(project "FritzHum-pcb-environmental-sensor"
-				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
-					(reference "TP10")
 					(unit 1)
 				)
 			)
@@ -2750,7 +3007,7 @@
 			(uuid "f1d852ab-f87f-4461-9436-3b6e49bae198")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
 					(reference "R1")
 					(unit 1)
@@ -2829,7 +3086,7 @@
 			(uuid "ac3eb838-0159-4b50-9f82-299f2f21cc83")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
 					(reference "#PWR05")
 					(unit 1)
@@ -2930,7 +3187,7 @@
 			(uuid "f06cdf57-227c-441b-ae74-6ddb6f15d429")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
 					(reference "U1")
 					(unit 1)
@@ -3010,7 +3267,7 @@
 			(uuid "71ff20a8-d168-4173-bb03-5af8ba4fa634")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
 					(reference "R2")
 					(unit 1)
@@ -3092,7 +3349,7 @@
 			(uuid "d64309e1-3bd2-4642-9178-0d737cc14007")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
 					(reference "R3")
 					(unit 1)
@@ -3101,8 +3358,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 233.68 33.02 270)
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 238.76 35.56 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3110,29 +3367,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d874a8a1-380a-4b5e-a702-b0bffb22a26e")
-		(property "Reference" "TP9"
-			(at 239.776 33.02 90)
+		(fields_autoplaced yes)
+		(uuid "cfa6d90d-89c5-4216-b54d-ae1399085347")
+		(property "Reference" "RH1"
+			(at 240.03 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 246.38 33.02 90)
+		(property "Value" "HR202L"
+			(at 240.03 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 233.68 38.1 0)
+		(property "Footprint" "Sensor:HR202L"
+			(at 238.76 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3143,7 +3403,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 38.1 0)
+			(at 238.76 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3153,8 +3413,8 @@
 				)
 			)
 		)
-		(property "Description" "test point"
-			(at 233.68 33.02 0)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 238.76 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3165,12 +3425,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "638ae0ca-5673-4ab4-b0c5-9d4cb24dedbe")
+			(uuid "868c0537-78e3-4464-8108-be01bc3058f4")
+		)
+		(pin "2"
+			(uuid "ab4d7f61-d20d-472a-9506-c1a81a539dae")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
-					(reference "TP9")
+					(reference "RH1")
 					(unit 1)
 				)
 			)
@@ -3246,7 +3509,7 @@
 			(uuid "be46de70-4e4f-418d-a486-710c04f4236f")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
 					(reference "#PWR04")
 					(unit 1)
@@ -3325,7 +3588,7 @@
 			(uuid "ba4a3c1b-0c87-4ee4-8546-8444d0b2a1aa")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
 					(reference "#PWR02")
 					(unit 1)
@@ -3404,7 +3667,7 @@
 			(uuid "3f47200f-be20-4f32-94f8-fce8d77e20f2")
 		)
 		(instances
-			(project "FritzHum-pcb-environmental-sensor"
+			(project "FritzHum-pcb-environmental-sensor-panelized"
 				(path "/abb224ae-75f4-495b-84f1-5facb578571b"
 					(reference "#PWR06")
 					(unit 1)
