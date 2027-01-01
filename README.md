@@ -2,26 +2,28 @@
 
 ## Project description
 
-An humidity and temperature sensor for environmental sensing and control. Probable technologies lineup:
+An humidity and temperature sensor for environmental sensing and control. Technologies lineup:
 
 - 10k NTC thermistor (temperature sensor) in 0805 packaging.
-- HR202L capacitive humidity sensor
-- Microcontroller will depend on the number of pins required for the systems. Currently at:
-- One analog input pin for the NTC
-- One digital pin for the one-wire implementation. Maybe two if i2c is picked.
+- HR202L capacitive humidity sensor.
+- Microcontroller Attiny402 with:
+- One analog input pin for the NTC.
+- One digital pin for the one-wire implementation.
 - Three pins for the HR202L sensor (two digital, one analog).
 
 ## Necessary materials and software
 
-All four AI’s I consult with recommended (among others) Attiny402 and (some) STM32G030J6M6. Both are SOIC-8 and obtainable from Aliexpress.
+Microcontroller Attiny402 SOIC-8 (obtainable from Aliexpress).
 
-Gerber files for PCB fabrication are on this repository, under the name “FritzHum-pcb-environmental-sensor.zip“. I would recommend you get those for JLCPCB, it costed me (in 01/2027) US$ 2 (plus shipping).
+Gerber files for PCB fabrication are on this repository, under the name “FritzHum-pcb-environmental-sensor-r01.zip“. I would recommend you get those for JLCPCB, it costed me (in 01/2027) US$ 2 (plus shipping).
 
 ## Schematic diagram and assembly
 
 HR202L (humidity sensor) datasheet: [https://www.makerhero.com/img/files/download/HR202L-Datasheet.pdf](https://www.makerhero.com/img/files/download/HR202L-Datasheet.pdf "‌")
 
 HR202L hardware connections and example code [https://github.com/bokunimowakaru/hr202l](https://github.com/bokunimowakaru/hr202l "‌")
+
+NTC temperature sensor uses either Steinhart–Hart equation or a pre-calculated look-up-table. Check current code sketch to be sure.
 
 Pinout of Attiny402:
 
@@ -50,16 +52,16 @@ Where [FritzHum\_3x3\_under50mm.json](FritzHum_3x3_under50mm.json) is the config
 
 ## Firmware
 
-_TODO_
+I could either use MPLAB X IDE 6.20 (same I already use for my PIC12F675 projects) or the VSCode plugin. Keep an eye on this repo for which one I decided to go with.
 
 ## Software
 
 - Kicad 10.0.9 PCB editor
-- MPLAB X 6.20 + XC8 compiler
+- MPLAB X 6.20 + XC8 compiler or VSCode + MPLAB plugin.
 
 ## Building details
 
-_TODO_
+Cut the HR202L teminals short (less than 5 mm), since they don’t need to hang/equilibrate too tall at all. Solder the NTC thermistor to its footprint (a cutout). Solder the 2.54 mm 3 pin pinheader to the SMD footprint at bottom of the board.
 
 ## Testing details
 
